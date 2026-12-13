@@ -4581,9 +4581,8 @@ func fire_weapon(a: Dictionary, origin: Vector3, dir: Vector3) -> void:
 					break
 			if is_gun:
 				spawn_bullet_impact(res["position"], res["normal"], hit_actor)
-		if is_gun:
-			spawn_bullet_tracer(tracer_start, end_pt)
-
+		#if is_gun:
+			#spawn_bullet_tracer(tracer_start, end_pt)
 func spawn_bullet_tracer(start_pos: Vector3, end_pos: Vector3) -> void:
 	if world_root == null:
 		return
